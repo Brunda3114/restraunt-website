@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave House | Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <a class="brand" href="#home">
+                <div class="brand-logo">🍔</div>
+                <h2>Crave House</h2>
+                <p>Your food, your happiness</p>
+            </a>
+
+            <div class="side-section">
+                <h3>Quick Links</h3>
+
+                <nav class="side-nav">
+                    <button class="nav-link active" data-page="home">1. Home</button>
+                    <button class="nav-link" data-page="menu">2. Menu</button>
+                    <button class="nav-link" data-page="orders">3. Your Orders</button>
+                    <button class="nav-link" data-page="wallet">4. Wallet</button>
+                    <button class="nav-link" data-page="profile">5. Profile</button>
+                    <button class="nav-link" id="logoutButton">6. Logout</button>
+                </nav>
+            </div>
+
+            <div class="side-section more-section">
+                <h3>More About Us</h3>
+                <a href="#about">1. Our Story</a>
+                <a href="#menu-section">2. Today's Dishes</a>
+                <a href="#footer">3. Contact Us</a>
+                <a href="#footer">4. Social Media Links</a>
+            </div>
+
+            <div class="sidebar-footer">
+                Made with <span>♥</span> for food lovers
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+
+                <label class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="searchInput" placeholder="Search Food Item">
+                </label>
+
+                <div class="topbar-actions">
+                    <button class="btn btn-red" id="signupButton">Signup</button>
+                    <button class="btn btn-red" id="loginButton">Login</button>
+                    <button class="avatar-button" id="profileButton">👨🏻‍🍳</button>
+                </div>
+
+            </header>
+
+
+            <!-- HOME SCREEN -->
+            <section id="homePage" class="page-view">
+
+                <section class="hero-banner">
+
+                    <div class="hero-copy">
+                        <p class="eyebrow">WEEKEND SPECIAL</p>
+
+                        <h1>
+                            Delicious<br>
+                            <span>Food Menu</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Freshly made. Happily served.
+                        </p>
+
+                        <button class="hero-button" data-go-menu>
+                            ORDER NOW
+                        </button>
+                    </div>
+
+                    <div class="hero-offer">
+                        UP TO<br>
+                        <strong>50%</strong><br>
+                        OFF
+                    </div>
+
+                    <div class="hero-delivery">
+                        24/7
+                        <em>Home Delivery</em>
+                    </div>
+
+                </section>
+
+
+                <div class="section-heading" id="menu-section">
+
+                    <div>
+                        <p class="eyebrow muted">MADE FRESH FOR YOU</p>
+                        <h2>Our Menu</h2>
+                    </div>
+
+                    <button class="text-button" data-go-menu>
+                        View full menu →
+                    </button>
+
+                </div>
+
+                <div id="homeMenuGrid" class="menu-grid">
+                    <p class="loading-message">Loading delicious food...</p>
+                </div>
+
+            </section>
+
+
+            <!-- MENU SCREEN -->
+            <section id="menuPage" class="page-view hidden">
+
+                <div class="page-title-row">
+                    <div>
+                        <p class="eyebrow muted">FIND YOUR NEW FAVOURITE</p>
+                        <h1>Menu</h1>
+                    </div>
+
+                    <span class="menu-count" id="menuCount"></span>
+                </div>
+
+                <div id="fullMenuGrid" class="menu-grid">
+                    <p class="loading-message">Loading delicious food...</p>
+                </div>
+
+            </section>
+
+
+            <!-- ORDERS SCREEN -->
+            <section id="ordersPage" class="page-view hidden simple-page">
+
+                <p class="eyebrow muted">YOUR RECENT ACTIVITY</p>
+                <h1>Your Orders</h1>
+
+                <div class="empty-state">
+                    <span>🧾</span>
+                    <h2>No orders yet</h2>
+                    <p>Your delicious orders will appear here.</p>
+                    <button class="btn btn-red" data-go-menu>Explore Menu</button>
+                </div>
+
+            </section>
+
+
+            <!-- WALLET SCREEN -->
+            <section id="walletPage" class="page-view hidden simple-page">
+
+                <p class="eyebrow muted">PAYMENT DETAILS</p>
+                <h1>Wallet</h1>
+
+                <div class="empty-state">
+                    <span>💳</span>
+                    <h2>Your wallet is hungry</h2>
+                    <p>Wallet payments are not part of this demo.</p>
+                </div>
+
+            </section>
+
+
+            <!-- PROFILE SCREEN -->
+            <section id="profilePage" class="page-view hidden simple-page">
+
+                <p class="eyebrow muted">YOUR ACCOUNT</p>
+                <h1>Profile</h1>
+
+                <div class="empty-state">
+                    <span>👨🏻‍🍳</span>
+                    <h2>Welcome to Crave House</h2>
+                    <p>Sign-in features are represented for this demo.</p>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer id="footer" class="main-footer">
+                <span>© 2026 Crave House</span>
+                <span>Good food. Good mood.</span>
+            </footer>
+
+        </main>
+
+
+        <!-- CART PANEL -->
+        <aside class="cart-panel">
+
+            <div class="cart-heading">
+                <div>
+                    <p class="eyebrow muted">READY WHEN YOU ARE</p>
+                    <h2>Your Order</h2>
+                </div>
+
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+
+            <div id="cartItems" class="cart-items">
+                <p class="cart-empty">
+                    Your cart is empty. Add something tasty!
+                </p>
+            </div>
+
+            <div class="cart-bottom">
+
+                <div class="cart-total">
+                    <span>Subtotal</span>
+                    <strong id="cartTotal">$0.00</strong>
+                </div>
+
+                <button class="btn btn-red checkout-button" id="placeOrderButton" disabled>
+                    Place Order
+                </button>
+
+                <p class="cart-note">Demo checkout · No real payment</p>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+
+</body>
+
+</html>
